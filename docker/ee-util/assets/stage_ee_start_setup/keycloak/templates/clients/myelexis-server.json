@@ -5,11 +5,20 @@
     "protocol": "openid-connect",
     "clientAuthenticatorType": "client-secret",
     "secret": "$(env:MYELEXIS_SERVER_CLIENT_SECRET)",
-    "fullScopeAllowed": false,
     "publicClient": false,
     "consentRequired": false,
     "standardFlowEnabled": false,
     "implicitFlowEnabled": false,
     "directAccessGrantsEnabled": false,
-    "serviceAccountsEnabled": true
+    "serviceAccountsEnabled": true,
+    "defaultClientScopes": [
+        "acr",
+        "basic",
+        "email",
+        "kc-admin-api",
+        "profile",
+        "roles",
+        "service_account",
+        "web-origins"
+    ]
 }
